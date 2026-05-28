@@ -1,0 +1,11 @@
+1-Por que TrechoRodovia é classe e "BR-116 KM 10-15" é objeto?
+    TrechoRodovia é o conceito que não pode ser definido sozinho sem suas caracterízticas definidas,
+    assim como o Veículo é um conceito sem definições. A "BR-116 KM 10-15" é a instância real de um objeto, 
+    com valores específicos, ocupando um lugar na memória. Eu não posso realizar a manutenção no TrechoRodovia,
+    mas posso realizar a manutenção no trecho "BR-116 KM 10-15".
+2-Como um método difere de uma função solta?
+    Um método altera o estado de um objeto específico e interage com outros atributos da mesma classe diferente
+    de uma função que para ser considerada função não precisa deste tipo de interação.
+3-Se nivelVegetacao fosse público, que quebra ocorreria?
+    Um programador poderia registrar que a vegetação tem -5cm (o que é fisicamente impossível) ou 5000km de altura. 
+    Isso afetaria a lógica de priorização do sistema, e ele enviaria equipes para lugares errados.
